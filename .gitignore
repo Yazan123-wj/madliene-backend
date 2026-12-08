@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Django
+media/*
+!media/.gitkeep
+staticfiles/
+*.log
+
+# OS and editors
+.DS_Store
+.idea/
+*.swp
